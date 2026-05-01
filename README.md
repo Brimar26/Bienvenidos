@@ -12,7 +12,7 @@
         .banner-container {
             position: relative;
             width: 100vw;
-            height: 500px;
+            height: 400px;
             background: linear-gradient(-45deg, #0ea5e9, #22c55e, #eab308, #f97316);
             background-size: 400% 400%;
             animation: gradientBG 12s ease infinite;
